@@ -66,8 +66,8 @@ Hasil evaluasi pada *test set* dari eksekusi `train.py` terakhir dirangkum pada 
 
 ## 5. Live Demo Link
 
-- **GitHub Repository:** `https://github.com/<username>/<repo-name>`
-- **Live Demo (Streamlit Community Cloud):** `https://<nama-app>.streamlit.app`
+- **GitHub Repository:** `https://github.com/ekal-17/UAP-MACHINE-LEARNING`
+- **Live Demo (Streamlit Community Cloud):** `https://uap-machine-learningg.streamlit.app/`
   
 ## 6. Struktur Folder
 ```text
