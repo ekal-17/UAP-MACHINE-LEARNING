@@ -55,8 +55,8 @@ Hasil evaluasi pada *test set* dari eksekusi `train.py` terakhir dirangkum pada 
 
 | Model | MAE | RMSE | R² |
 | :--- | :---: | :---: | :---: |
-| Feedforward_NN | 0.508145 | 0.594585 | 0.707648 |
-| XGBoost | 0.510942 | 0.598062 | 0.704219 |
+| Feedforward_NN | 0.508 | 0.5948 | 0.7074 |
+| XGBoost | 0.5109 | 0.5981 | 0.7042 |
 
 - Analisis perbandingan: `Feedforward_NN` mencatat error sedikit lebih rendah (`MAE` dan `RMSE`) serta `R²` sedikit lebih tinggi dibanding `XGBoost`, dengan selisih yang relatif tipis.
 - Grafik & artefak evaluasi:
