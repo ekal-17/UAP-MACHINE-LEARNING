@@ -4,7 +4,7 @@
 
 Aplikasi web berbasis **Streamlit** untuk memprediksi tingkat kepuasan pelanggan (`Customer_Rating`, skala `1.0–5.0`) pada transaksi ritel global sekaligus membandingkan performa **Feedforward Neural Network (FNN)** dan **XGBoost**. Proyek ini disusun untuk memenuhi **Machine Learning Module Final Exam (Version 2.2, August 2026)** di Laboratorium Informatika Universitas Muhammadiyah Malang.
 
-## 1. Project Description
+## 1. Deskripsi Project
 
 Kepuasan pelanggan menjadi indikator penting dalam evaluasi operasional ritel global. Pada proyek ini, data transaksi tabular digunakan untuk memprediksi nilai `Customer_Rating` secara interaktif melalui web, dilengkapi perbandingan dua pendekatan pemodelan (neural network berbasis Keras/TensorFlow dan *gradient boosted trees* berbasis XGBoost), visualisasi evaluasi, serta interpretasi fitur (*Permutation Feature Importance*).
 
@@ -37,7 +37,7 @@ Kepuasan pelanggan menjadi indikator penting dalam evaluasi operasional ritel gl
    streamlit run app.py
    ```
 
-## 3. Model Description
+## 3. Deskripsi Model
 
 - **Preprocessing (`ColumnTransformer`):**
   - Fitur numerik dinormalisasi menggunakan `StandardScaler`.
