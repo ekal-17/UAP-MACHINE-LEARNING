@@ -1,0 +1,13 @@
+feature,importance_rmse
+num__Delivery_Time_Days,0.8305508852005005
+num__Total_Revenue,0.006067252159118653
+num__Unit_Price,0.002894735336303711
+num__DayOfWeek,0.0013728022575378418
+cat__Gender_Non-binary,0.00042449235916137696
+num__Month,0.00034835338592529295
+cat__Payment_Method_Bank Transfer,0.0003220677375793457
+num__Quantity,0.00026117563247680665
+cat__Location_India,0.00015611648559570311
+cat__Product_Category_Home & Kitchen,0.0001438736915588379
+cat__Payment_Method_PayPal,0.00011911392211914063
+cat__Gender_Female,9.473562240600586e-05

@@ -1,0 +1,19 @@
+{
+  "best_model": "Feedforward_NN",
+  "num_cols": [
+    "Customer_Age",
+    "Unit_Price",
+    "Quantity",
+    "Discount_Applied",
+    "Total_Revenue",
+    "Delivery_Time_Days",
+    "Month",
+    "DayOfWeek"
+  ],
+  "cat_cols": [
+    "Gender",
+    "Location",
+    "Product_Category",
+    "Payment_Method"
+  ]
+}
