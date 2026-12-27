@@ -2,7 +2,7 @@
 
 # Prediksi Tingkat Kepuasan Pelanggan pada Transaksi Ritel Global Berbasis Web Menggunakan Perbandingan Feedforward Neural Network dan XGBoost
 
-Aplikasi web berbasis **Streamlit** untuk memprediksi tingkat kepuasan pelanggan (`Customer_Rating`, skala `1.0–5.0`) pada transaksi ritel global sekaligus membandingkan performa **Feedforward Neural Network (FNN)** dan **XGBoost**. Proyek ini disusun untuk memenuhi **Machine Learning Module Final Exam (Version 2.2, August 2026)** di Laboratorium Informatika Universitas Muhammadiyah Malang.
+Aplikasi web berbasis **Streamlit** untuk memprediksi tingkat kepuasan pelanggan (`Customer_Rating`, skala `1.0–5.0`) pada transaksi ritel global sekaligus membandingkan performa **Feedforward Neural Network (FNN)** dan **XGBoost**.
 
 ## 1. Deskripsi Project
 
