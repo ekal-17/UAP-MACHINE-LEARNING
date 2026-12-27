@@ -49,9 +49,9 @@ Kepuasan pelanggan menjadi indikator penting dalam evaluasi operasional ritel gl
 - **Explainable AI (XAI):**
   - *Permutation Feature Importance* pada model XGBoost (`artifacts/xai_permutation_xgb.csv`) untuk melihat fitur yang paling memengaruhi RMSE.
 
-## 4. Results and Analysis
+## 4. Hasil dan Analisis
 
-Hasil evaluasi pada *test set* dari eksekusi `train.py` terakhir dirangkum pada tabel berikut[cite: 1, 6, 10]:
+Hasil evaluasi pada *test set* dari eksekusi `train.py` terakhir dirangkum pada tabel berikut:
 
 | Model | MAE | RMSE | R² |
 | :--- | :---: | :---: | :---: |
