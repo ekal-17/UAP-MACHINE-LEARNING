@@ -49,8 +49,27 @@ Kepuasan pelanggan menjadi indikator penting dalam evaluasi operasional ritel gl
 - **Explainable AI (XAI):**
   - *Permutation Feature Importance* pada model XGBoost (`artifacts/xai_permutation_xgb.csv`) untuk melihat fitur yang paling memengaruhi RMSE.
 
-## 4. Struktur Folder
+## 4. Results and Analysis
 
+Hasil evaluasi pada *test set* dari eksekusi `train.py` terakhir dirangkum pada tabel berikut[cite: 1, 6, 10]:
+
+| Model | MAE | RMSE | R² |
+| :--- | :---: | :---: | :---: |
+| Feedforward_NN | 0.508145 | 0.594585 | 0.707648 |
+| XGBoost | 0.510942 | 0.598062 | 0.704219 |
+
+- Analisis perbandingan: `Feedforward_NN` mencatat error sedikit lebih rendah (`MAE` dan `RMSE`) serta `R²` sedikit lebih tinggi dibanding `XGBoost`, dengan selisih yang relatif tipis.
+- Grafik & artefak evaluasi:
+  - Tabel metrik: `artifacts/metrics_comparison.csv`
+  - Scatter plot *Actual vs Predicted*: `artifacts/actual_vs_pred.png`
+  - Grafik *feature importance* (XAI): tab **XAI & Insights** pada `app.py` (sumber `artifacts/xai_permutation_xgb.csv`)
+
+## 5. Live Demo Link
+
+- **GitHub Repository:** `https://github.com/<username>/<repo-name>`
+- **Live Demo (Streamlit Community Cloud):** `https://<nama-app>.streamlit.app`
+  
+## 6. Struktur Folder
 ```text
 UAP MACHINE LEARNING/
 ├── README.md
