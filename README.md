@@ -1,1 +1,61 @@
 # UAP-MACHINE-LEARNING
+# Prediksi Tingkat Kepuasan Pelanggan pada Transaksi Ritel Global Berbasis Web Menggunakan Perbandingan Feedforward Neural Network dan XGBoost
+
+Aplikasi web berbasis **Streamlit** untuk memprediksi tingkat kepuasan pelanggan (`Customer_Rating`, skala `1.0–5.0`) pada transaksi ritel global sekaligus membandingkan performa **Feedforward Neural Network (FNN)** dan **XGBoost**[cite: 1, 10, 12]. Proyek ini disusun untuk memenuhi **Machine Learning Module Final Exam (Version 2.2, August 2026)** di Laboratorium Informatika Universitas Muhammadiyah Malang[cite: 1, 2].
+
+## 1. Project Description
+
+Kepuasan pelanggan menjadi indikator penting dalam evaluasi operasional ritel global. Pada proyek ini, data transaksi tabular digunakan untuk memprediksi nilai `Customer_Rating` secara interaktif melalui web, dilengkapi perbandingan dua pendekatan pemodelan (neural network berbasis Keras/TensorFlow dan *gradient boosted trees* berbasis XGBoost), visualisasi evaluasi, serta interpretasi fitur (*Permutation Feature Importance*)[cite: 1, 5, 10, 12].
+
+- **Dataset:** `cleaned_global_ecommerce_data.csv` (50.000 baris, 15 kolom; memenuhi kriteria *Tabular Data* minimal 50.000 data dan 12 kolom)[cite: 1, 4]
+- **Target Prediksi:** `Customer_Rating` (rentang `1.0–5.0`) [cite: 10, 12]
+- **Fitur Utama:** `Customer_Age`, `Gender`, `Location`, `Product_Category`, `Payment_Method`, `Unit_Price`, `Quantity`, `Discount_Applied`, `Total_Revenue` (dihitung otomatis), `Delivery_Time_Days`, serta fitur waktu (`Month`, `DayOfWeek` dari `Date`)
+
+## 2. Installation Steps
+
+1. **Masuk ke folder proyek & aktifkan virtual environment (Windows PowerShell):**
+   ```powershell
+   cd D:\rating-prediction-web
+   python -m venv .venv
+   .\.venv\Scripts\Activate.ps1
+   
+2. Install dependensi:
+PowerShell
+pip install --upgrade pip
+pip install -r requirements.txt
+
+3. Pastikan dataset berada di data/cleaned_global_ecommerce_data.csv, lalu latih model:
+PowerShell
+python train.py
+
+4. Jalankan aplikasi web Streamlit:
+PowerShell
+streamlit run app.py
+
+3. Model Description
+-Preprocessing (ColumnTransformer):
+  Fitur numerik dinormalisasi menggunakan StandardScaler.
+  Fitur kategorikal di-encode menggunakan OneHotEncoder(handle_unknown="ignore", sparse_output=False).
+-Feedforward Neural Network (FNN / Keras):
+  Arsitektur dense dengan regularisasi L2, Dropout, EarlyStopping, dan lapisan keluaran Dense(1, activation="sigmoid") + Rescaling(scale=4.0, offset=1.0) agar prediksi terikat pada rentang [1.0, 5.0][cite: 1, 12].
+-XGBoost Regressor:
+  Model gradient boosting berbasis pohon (n_estimators=300, max_depth=6, learning_rate=0.05, subsample=0.8, colsample_bytree=0.8).   
+-Explainable AI (XAI):
+  Permutation Feature Importance pada model XGBoost (artifacts/xai_permutation_xgb.csv) untuk melihat fitur yang paling memengaruhi RMSE.
+
+
+UAP MACHINE LEARNING/
+├── README.md
+├── requirements.txt
+├── train.py
+├── app.py
+├── data/
+│   └── cleaned_global_ecommerce_data.csv
+└── artifacts/
+    ├── preprocessor.joblib
+    ├── xgboost_model.joblib
+    ├── fnn_model.keras
+    ├── metrics_comparison.csv
+    ├── xai_permutation_xgb.csv
+    ├── actual_vs_pred.png
+    └── metadata.json
